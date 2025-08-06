@@ -28,7 +28,7 @@ const About = () => {
         👋
       </h1>
 
-      <div className="mt-5 flex flex-col gap-3 text-slate-500 text-center">
+      <div className="mt-5 flex flex-col gap-3 text-slate-500 text-center ">
         <p className="text-slate-500 mt-2 p-2 leading-relaxed">
           Hi, I'm Anuj Kushwaha, a passionate and performance-driven Full Stack
           Developer with strong expertise in MERN Stack (MongoDB, Express,
@@ -76,7 +76,7 @@ const About = () => {
           <p>My academic journey and qualifications over the years.</p>
         </div>
 
-        <div className="mt-12">
+        <div className="mt-12 px-2">
           <Chrono
             items={items}
             mode="VERTICAL"

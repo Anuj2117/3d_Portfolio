@@ -25,8 +25,8 @@ const Projects = () => {
           Projects
         </span>
       </h3>
-      <div className="mt-5 text-slate-500">
-        <p className="text-slate-500 mt-2 p-2 leading-relaxed">
+      <div className=" flex flex-col mt-5 text-slate-500 text-center ">
+        <p className="text-slate-500 mt-2 p-2 leading-relaxed ">
           I've embarked on numerous projects throughout the years, but these are
           the ones I hold closest to my heart. Many of them are open-source, so
           if you come across something that piques your interest, feel free to
@@ -35,7 +35,7 @@ const Projects = () => {
         </p>
       </div>
 
-      <div className="mt-12">
+      <div className="mt-12 px-2">
         <Chrono
           items={items}
           mode="VERTICAL_ALTERNATING"

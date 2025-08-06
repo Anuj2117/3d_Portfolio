@@ -99,7 +99,7 @@ function Contact() {
               type="text"
               name="name"
               placeholder="Your Name"
-              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400"
+              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
               required
               value={Form.name}
               onChange={handleChange}
@@ -114,7 +114,7 @@ function Contact() {
               type="email"
               name="email"
               placeholder="your@gmail.com"
-              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400"
+              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
               required
               value={Form.email}
               onChange={handleChange}
@@ -129,7 +129,7 @@ function Contact() {
               name="message"
               rows={4}
               placeholder="Let me know how I can help you!"
-              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400"
+              className="mt-2 w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
               required
               value={Form.message}
               onChange={handleChange}
